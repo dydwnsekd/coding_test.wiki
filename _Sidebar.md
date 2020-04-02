@@ -1,7 +1,7 @@
 <ul>
-  <li> [Home](https://github.com/dydwnsekd/coding_test/wiki)
+  <li> <a href="https://github.com/dydwnsekd/coding_test/wiki">Home</a>
     <ul>
-      <li> [second_page](https://github.com/dydwnsekd/coding_test/wiki/second_page) </li>
+      <li> <a href="https://github.com/dydwnsekd/coding_test/wiki/second_page">Second_page</a> </li>
     </ul> 
   </li>
 </ul>
